@@ -1,0 +1,163 @@
+################################################################################
+# GERAL (SO/IDE)
+################################################################################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.sublime-*
+
+# Logs / temporários
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+################################################################################
+# BACK-END (.NET / C#)
+################################################################################
+# VS / Rider
+.vs/
+*.user
+*.suo
+
+# Build artefacts
+**/bin/
+**/obj/
+**/out/
+# Testes/coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+.coverage/
+coverage/
+# NuGet
+packages/
+*.nupkg
+# Ferramentas
+.nuget/
+tools/
+# Secret configs (ajuste conforme seu projeto)
+secrets.json
+appsettings.*.local.json
+appsettings.Local.json
+# Stryker.NET
+StrykerOutput/
+*.stryker.log
+stryker*.log
+
+################################################################################
+# FLUTTER (Android, iOS, Web, Desktop)
+################################################################################
+# Núcleo Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+.flutter-versions
+
+# Build Flutter
+build/
+# (se tiver múltiplos apps/packages)
+**/build/
+
+# Arquivos gerados
+**/*.g.dart
+**/*.freezed.dart
+
+# Pub lockfile:
+# - Para APPS Flutter, geralmente COMMITAR pubspec.lock.
+# - Para PACKAGES, costuma-se ignorar. Descomente se for package:
+# pubspec.lock
+
+################################################################################
+# ANDROID
+################################################################################
+**/android/.gradle/
+**/android/.idea/
+**/android/local.properties
+**/android/**/build/
+**/android/captures/
+**/android/*.iml
+# Keystore/credenciais (não versionar)
+**/android/key.properties
+**/*.jks
+**/*.keystore
+
+################################################################################
+# iOS (Flutter + CocoaPods)
+################################################################################
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+
+# CocoaPods (mantenha o Podfile e Podfile.lock)
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Podfile.lock
+
+# Xcode
+**/ios/DerivedData/
+**/ios/.generated/
+**/ios/Runner.xcworkspace/xcuserdata/
+**/ios/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+**/ios/Runner.xcodeproj/xcuserdata/
+**/ios/**/*.xcuserstate
+**/ios/**/*_CodeSignature
+**/ios/**/Symbols/
+
+################################################################################
+# WEB (Flutter Web)
+################################################################################
+# Build de web (se fizer build fora de /build padrão)
+**/web-build/
+# Service worker gerado
+**/web/flutter_service_worker.js
+
+################################################################################
+# DESKTOP (macOS/Windows/Linux)
+################################################################################
+# macOS app build
+**/macos/Flutter/ephemeral/
+**/macos/DerivedData/
+**/macos/Runner/GeneratedPluginRegistrant.*
+**/macos/Runner.xcworkspace/xcuserdata/
+**/macos/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+**/macos/**/*.xcuserstate
+
+# Windows build
+**/windows/flutter/ephemeral/
+
+# Linux build
+**/linux/flutter/ephemeral/
+
+################################################################################
+# AMBIENTE/CONFIG OPICIONAL
+################################################################################
+# Dotenv / credenciais (se usar)
+.env
+.env.*
+*.secret
+*.secrets

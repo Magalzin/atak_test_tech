@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+
+    <!-- liberar HTTP só para hosts locais -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain>10.0.2.2</domain>      <!-- Android Emulator -->
+        <domain>127.0.0.1</domain>
+        <domain>localhost</domain>
+        <!-- sua máquina na LAN (substitua!) -->
+        <domain>192.168.110.22</domain>
+    </domain-config>
+</network-security-config>
